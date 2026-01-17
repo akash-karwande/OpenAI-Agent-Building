@@ -1,0 +1,18 @@
+{
+  "name": "agenticworkflow",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.3.9",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "zod": "^3.25.76"
+  }
+}
