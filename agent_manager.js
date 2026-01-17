@@ -31,7 +31,7 @@ const processRefund = tool({
         reason: z.string().describe("reason for refund")
     }),
     execute: async function ({ customerId, reason }) {
-        await fs.appendFile("./refund.txt", `Refund for customer having customer id ${customerId} for ${reason}`);
+        await fs.appendFile("./refund.txt", `Refund for customer having customer id ${customerId} for ${reason} \n`);
 
         return { refund: true }
     }
